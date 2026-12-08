@@ -9,9 +9,9 @@ restaurant-grade bowl.
 import os
 
 SENTENCE = (
-    "Toast the dry noodle block in sizzling butter until golden and nutty, "
-    "then simmer it in half the water so the broth turns glossy, rich, and "
-    "clinging instead of thin."
+    "Slip one tinned anchovy fillet into the bubbling pot; it melts unseen, "
+    "and springy noodles lift from a glossy, deeply meaty broth that tastes "
+    "hours-simmered, never fishy."
 )
 
 

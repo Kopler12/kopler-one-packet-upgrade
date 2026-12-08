@@ -9,13 +9,12 @@ One packet of instant noodles, one upgrade, one sentence. This entry for the
 answers a simple question: what is the single best real-world trick that lifts
 a packet of instant noodles into a restaurant-grade bowl?
 
-The answer is a technique borrowed from the way good kitchens treat dried
-pasta: toast the noodle block itself before it ever touches water. A hot pan
-and a knob of butter turn the pale, brittle cake golden and nutty, and boiling
-it in half the usual water concentrates everything that follows — the broth
-comes out glossy and clinging instead of thin and watery, and every strand
-carries the toasted aroma with it. It costs nothing extra, takes two minutes,
-and any home cook can do it tonight with what is already in the cupboard.
+The answer is a single tinned anchovy fillet, slipped into the pot while the
+noodles bubble. It melts away completely — no bones, no fishiness, nothing to
+see — and leaves behind the deep, meaty savouriness that packet broth always
+lacks, the kind of flavour that normally takes hours of simmering. The noodles
+stay springy, the broth turns glossy, and one cheap tin from any supermarket
+does the whole job tonight.
 
 ## How it runs
 
@@ -26,7 +25,7 @@ and any home cook can do it tonight with what is already in the cupboard.
 python3 main.py
 ```
 
-The sentence is one line, 165 characters, UTF-8, inside the competition's
+The sentence is one line, 170 characters, UTF-8, inside the competition's
 1–180 character gate.
 
 ## License
